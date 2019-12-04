@@ -1,1 +1,1 @@
-<<todo>>
+Simple, programmatically generated grid of streets based on Midtown Manhattan.
