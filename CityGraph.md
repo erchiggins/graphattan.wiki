@@ -33,4 +33,4 @@ the entry set of the CityGraph map, so duplicate Vertices cannot be added.
 A list of Edges accompanies each Vertex. Duplicate Edges are allowed (parallel paths). 
 
 ## UML Diagram of walk.graphattan.graph Package
-![walk.graphattan.graph](/assets/walk.graphattan.graph.jpg)
+![walk.graphattan.graph](https://github.com/erchiggins/graphattan/blob/master/assets/walk.graphattan.graph.jpg)
