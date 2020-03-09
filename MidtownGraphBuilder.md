@@ -13,5 +13,3 @@ with spacing derived from New York City's street and avenue structure.
 The MidtownGraphBuilder class in the walk.graphattan.builder.midtown extends the abstract class GraphBuilder in the walk.graphattan.builder package. It implements the build() method.
 
 Additionally, it has setStart() and setFinish() methods for specifying the starting point and destination of a pedestrian's traversal. The CityGraph will be constructed as a rectangle with these two points as opposite corners. Later iterations may include some padding around this rectangle. 
-
-### Construction
